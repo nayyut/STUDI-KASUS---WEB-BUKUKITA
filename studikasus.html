@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BukuKita - Toko Buku Online Terlengkap</title>
+</head>
+<body>
+
+    <h1>Selamat Datang di BukuKita!</h1>
+    <h2>Toko Buku Online Terlengkap</h2>
+
+    <p>
+        [ <a href="#">Beranda</a> ] 
+        [ <a href="#">Katalog</a> ] 
+        [ <a href="#">Promo</a> ] 
+        [ <a href="#">Tentang Kami</a> ] 
+        [ <a href="#">Kontak</a> ]
+    </p>
+
+    <hr>
+
+    <h3>Tentang Kami</h3>
+    <p>
+        BukuKita adalah toko buku online yang didirikan sejak tahun 2020 dengan misi untuk menyebarkan literasi ke seluruh penjuru Indonesia. 
+        Kami percaya bahwa buku adalah jendela dunia, dan kami berkomitmen untuk menyediakan akses mudah dan terjangkau ke berbagai jenis buku berkualitas bagi semua kalangan.
+    </p>
+    <p>
+        Visi kami adalah menjadi platform toko buku online terdepan di Indonesia yang inovatif dan terpercaya.
+    </p>
+
+    <hr>
+
+    <h3>Hubungi Kami</h3>
+    <form action="#" method="post">
+        <label for="nama">Nama Lengkap:</label><br>
+        <input type="text" id="nama" name="nama"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="telepon">Nomor Telepon:</label><br>
+        <input type="tel" id="telepon" name="telepon"><br><br>
+
+        <label for="topik">Topik Pesan:</label><br>
+        <select id="topik" name="topik">
+            <option value="umum">Pertanyaan Umum</option>
+            <option value="pemesanan">Pemesanan</option>
+            <option value="kerjasama">Kerja Sama</option>
+        </select><br><br>
+
+        <label for="pesan">Pesan Anda:</label><br>
+        <textarea id="pesan" name="pesan" rows="4" cols="40"></textarea><br><br>
+
+        <p>Bagaimana Anda Mengetahui Kami? (Pilih satu)</p>
+        <input type="radio" id="sosial" name="sumber" value="media_sosial">
+        <label for="sosial">Media Sosial</label><br>
+
+        <input type="radio" id="mesin" name="sumber" value="mesin_pencari">
+        <label for="mesin">Mesin Pencari</label><br>
+
+        <input type="radio" id="teman" name="sumber" value="rekomendasi_teman">
+        <label for="teman">Rekomendasi Teman</label><br><br>
+
+        <input type="checkbox" id="setuju" name="setuju">
+        <label for="setuju">Setujui Syarat & Ketentuan</label><br><br>
+
+        <button type="submit">Kirim Pesan</button>
+    </form>
+
+</body>
+</html>
